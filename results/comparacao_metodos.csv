@@ -1,0 +1,9 @@
+Algoritmo,Representação,k_efetivo,silhouette,davies_bouldin,calinski_harabasz
+K-means,SVD,15,0.1133,2.1249,120.04
+K-means,PCA,15,0.1133,2.1249,120.04
+K-means,Autoencoder,15,0.1347,1.8239,207.7
+K-means,Raw,15,0.0078,5.2547,21.57
+DBSCAN,SVD,2,0.1064,1.3468,21.7
+Hierárquico Ward,SVD,15,0.0804,2.3898,101.38
+Kernel K-means (RBF),SVD + KernelPCA,15,0.1548,1.7949,155.35
+K-means (sem outliers),SVD,15,0.12,2.0514,117.19
