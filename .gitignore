@@ -1,0 +1,65 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Jupyter ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Ambientes virtuais ───────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Dados brutos e processados (download automático) ─────
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ─── Artefatos de entrega (gerados, não versionados) ──────
+main.html
+*.zip
+
+# ─── Ferramentas de IA (Claude, Cursor, Copilot, etc.) ────
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
+.aider*
+.aider.tags.cache.v*/
+.copilot/
+
+# ─── IDEs ─────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ─── macOS ────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# ─── TensorFlow / Keras ───────────────────────────────────
+*.h5
+*.keras
+saved_model/
+checkpoints/
+
+# ─── Logs e temporários ───────────────────────────────────
+*.log
+*.tmp
+*.bak
